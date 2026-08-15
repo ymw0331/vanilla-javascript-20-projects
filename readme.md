@@ -1,3 +1,5 @@
+
+
 #### A list of 20 projects from the ZTM JS-20-Projects course. Each project built using pure JavaScript, HTML5, and CSS3, and built with best practices for building responsive and mobile-first web applications.
 
 
@@ -101,7 +103,7 @@ A sleek and customizable countdown web app that utilizes the Date object and loc
 
 **Book Keeper** - _DOM, localStorage_<br>
 <em>
-A tool to keep track of reading lists using DOM manipulation and localStorage.
+A tool to keep track of website bookmarks using DOM manipulation and localStorage.
 </em>
 
 🔗 <https://vjs-wayney-book-keeper.netlify.app>
